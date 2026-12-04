@@ -1,4 +1,4 @@
-# SpelunkrTV for Xbox Dev Mode UWP
+# SpelunkrTV for Xbox Dev Mode UWP (Unofficial UWP port)
 
 The app opens [Spelunkr's TV view](https://spelunkr.tv/?tv) in a UWP WebView2 window and maps Xbox controller input to the TV controls. An internet connection is required.
 
