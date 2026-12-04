@@ -1,0 +1,13 @@
+.vs/
+**/bin/
+**/obj/
+**/AppPackages/
+dist/
+*.user
+*.suo
+*.pfx
+*.pvk
+*.cer
+*.msix
+*.appx
+*.appxsym
